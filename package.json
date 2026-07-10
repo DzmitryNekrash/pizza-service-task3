@@ -1,0 +1,11 @@
+{
+  "name": "pizza-monorepo",
+  "version": "1.0.0",
+  "description": "Pizza Enterprise Monorepo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:production": "pnpm --filter pizza-production dev",
+    "test:production": "pnpm --filter pizza-production test"
+  }
+}
