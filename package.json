@@ -6,11 +6,13 @@
   "type": "module",
   "scripts": {
     "dev:production": "pnpm --filter pizza-production dev",
+    "dev:ordering": "pnpm --filter pizza-ordering dev",
     "test:production": "pnpm --filter pizza-production test"
   },
   "dependencies": {
     "dotenv": "^17.4.2",
     "drizzle-orm": "^0.45.2",
-    "postgres": "^3.4.9"
+    "postgres": "^3.4.9",
+    "zod": "^4.4.3"
   }
 }
